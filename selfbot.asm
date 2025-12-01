@@ -24,7 +24,6 @@ mov rsi, rbx
 lea rdi, [rel temp]
 call sprintf
 lea r8, [rel temp]
-mov rdi, r8
 jmp skippy
 skip:
 call strlen
